@@ -1,4 +1,4 @@
-# Forest Department Conservation System - Environmental Management Platform
+# Blog of Nature Articles - Environmental Management Platform of Articles 
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 </div>
 
-A comprehensive full-stack environmental conservation system built with React (Vite.js), Node.js, Express, and MongoDB. The Forest Department Conservation System provides a complete solution for managing conservation articles, wildlife events, publications, awards, and public inquiries, featuring separate user and admin dashboards with real-time updates.
+Blog of Nature Articles built with React (Vite.js), Node.js, Express, and MongoDB. The Blog of Nature Articles provides a complete solution for managing conservation articles, wildlife events, publications, awards, and public inquiries, featuring separate user and admin dashboards with real-time updates.
 
 <br>
 
@@ -32,7 +32,7 @@ A comprehensive full-stack environmental conservation system built with React (V
 
 ## 📖 About
 
-The Forest Department Conservation System is a full-stack environmental management platform designed to streamline conservation efforts and public engagement. The system features a modern React-based frontend with Tailwind CSS, backed by a robust Node.js/Express backend with real-time WebSocket communication. It supports multiple user roles including Admin and User, each with dedicated dashboards and specific functionalities.
+TheBlog of Nature Articles is a full-stack environmental management platform designed to streamline conservation efforts and public engagement. The system features a modern React-based frontend with Tailwind CSS, backed by a robust Node.js/Express backend with real-time WebSocket communication. It supports multiple user roles including Admin and User, each with dedicated dashboards and specific functionalities.
 
 The system enables environmental organizations to:
 - Publish and manage conservation articles and research
@@ -631,6 +631,7 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
 <div align="center">
 
-**Built with 🌲 for environmental conservation and sustainability**
+**Built with 🌲 for environmental conservation and sustainability for Blog of Nature Articles**
 
 </div>
+
